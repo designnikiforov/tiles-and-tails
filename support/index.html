@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tiles &amp; Tails — Support</title>
+<style>
+body{margin:0;background:#FFF6E6;color:#3A1D5C;font:16px/1.6 -apple-system,system-ui,sans-serif}
+main{max-width:680px;margin:0 auto;padding:32px 20px 80px}
+h1{color:#7A2FD0;font-size:28px;line-height:1.25} h2{color:#7A2FD0;font-size:18px;margin-top:28px}
+a{color:#7A2FD0} nav{display:flex;gap:8px;margin-bottom:24px}
+button{background:#fff;color:#7A2FD0;border:2px solid #7A2FD0;border-radius:999px;padding:6px 16px;font:inherit;font-weight:700;cursor:pointer}
+button.on{background:#7A2FD0;color:#fff}
+</style></head><body><main>
+<nav><button id="b-en" class="on">EN</button><button id="b-ru">RU</button></nav>
+<section lang="en"><h1>Tiles &amp; Tails — Support</h1>
+<p>Questions, bugs or ideas? Write to <a href="mailto:zeromine.app@gmail.com">zeromine.app@gmail.com</a>.</p>
+<h2>Restore purchases</h2><p>Settings (gear on the home screen) → Restore Purchases brings back &quot;No Ads&quot;. Coin packs and the piggy bank are consumables and are not restored.</p>
+<h2>Ad privacy</h2><p>Settings → Privacy Settings reopens the ad consent form (EEA, UK, Switzerland). Tracking can be turned off in iOS Settings → Privacy &amp; Security → Tracking.</p>
+<h2>Your data</h2><p>All progress is stored only on your device. Deleting the app erases it.</p>
+<p><a href="../privacy/">Privacy Policy</a></p></section>
+<section lang="ru"><h1>Tiles &amp; Tails — Поддержка</h1>
+<p>Вопросы, ошибки или идеи пишите на&nbsp;<a href="mailto:zeromine.app@gmail.com">zeromine.app@gmail.com</a>.</p>
+<h2>Восстановление покупок</h2><p>Настройки (шестерёнка на&nbsp;главном экране) → «Восстановить покупки» возвращает «Без рекламы». Наборы монет и&nbsp;копилка расходуемые и&nbsp;не&nbsp;восстанавливаются.</p>
+<h2>Конфиденциальность рекламы</h2><p>Настройки → «Конфиденциальность» снова открывает форму согласия на&nbsp;рекламу (ЕЭЗ, Великобритания, Швейцария). Отслеживание выключается в&nbsp;Настройки iOS → Конфиденциальность и&nbsp;безопасность → Отслеживание.</p>
+<h2>Ваши данные</h2><p>Весь прогресс хранится только на&nbsp;вашем устройстве. При удалении приложения он стирается.</p>
+<p><a href="../privacy/">Политика конфиденциальности</a></p></section>
+</main><script>
+function set(l){document.querySelectorAll('section').forEach(s=>s.style.display=s.lang===l?'block':'none');
+document.documentElement.lang=l;document.getElementById('b-en').className=l==='en'?'on':'';document.getElementById('b-ru').className=l==='ru'?'on':'';}
+document.getElementById('b-en').onclick=()=>set('en');document.getElementById('b-ru').onclick=()=>set('ru');
+var q=new URLSearchParams(location.search).get('lang');
+set(q||((navigator.language||'en').toLowerCase().startsWith('ru')?'ru':'en'));
+</script></body></html>
